@@ -17,7 +17,7 @@ Not provided at the moment. See: [Issue #1](https://github.com/GPCsolutions/goog
 
 1. Download the project in your preferred format: .tar.gz or .zip.  
 2. Decompress the archive on your machine. All the script files belong to a google-shared-contacts-client/ directory.  
-3. Install dependencies:
-```
-pip install requirements.txt
-```
+3. Install dependencies:  
+   ```
+   pip install requirements.txt
+   ```
