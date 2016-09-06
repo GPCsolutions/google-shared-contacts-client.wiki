@@ -1,0 +1,3 @@
+- [Installation](Installation)
+- [Usage](Usage)
+- [Supported contacts fields](SupportedContactFields)
