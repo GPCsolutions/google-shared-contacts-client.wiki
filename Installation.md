@@ -8,15 +8,15 @@ Not provided at the moment. See: [Issue #1](https://github.com/GPCsolutions/goog
 
 ## Requirements
 
-Python 2.6 or higher
-[oauth2client library](https://github.com/google/oauth2client)
-[GData Python client library](https://github.com/google/gdata-python-client)
-A Google Apps domain administrator account
+- Python 2.6 or higher
+- [oauth2client library](https://github.com/google/oauth2client)
+- [GData Python client library](https://github.com/google/gdata-python-client)
+- A Google Apps domain administrator account
 
 ## Installation Procedure
 
-Download the project in your preferred format: .tar.gz or .zip.
-Decompress the archive on your machine. All the script files belong to a google-shared-contacts-client/ directory.
+Download the project in your preferred format: .tar.gz or .zip.  
+Decompress the archive on your machine. All the script files belong to a google-shared-contacts-client/ directory.  
 Install dependencies:
 ```
 pip install requirements.txt
