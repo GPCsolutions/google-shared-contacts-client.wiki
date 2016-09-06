@@ -13,7 +13,8 @@
 
 ## Windows
 
-1. Install Python **2** from https://www.python.org/downloadske sure to select "Add python.exe to Path" for the following commands to work
+1. Install Python **2** from https://www.python.org/downloads  
+   Make sure to select "Add python.exe to Path" for the following command to work.
 2. Go to the google-shared-contacts-client directory and install the dependencies:
    ```
    python -m pip install -r requirements.txt
